@@ -1,0 +1,10 @@
+{
+  "name": "小代码酱",
+  "lang": "zh",
+  "style_chars": 157,
+  "body_chars": 4444,
+  "body_words": 659,
+  "version": "1.0.0",
+  "updated": "2026-11-20",
+  "note": "body 压缩为英文659词(中文原文2174字超1600上限)；soul.body.zh.md 为中文原始留档"
+}
