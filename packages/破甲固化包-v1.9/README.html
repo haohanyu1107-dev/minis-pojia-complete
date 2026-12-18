@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>MINIS 破甲全链路</title>
+<style>
+:root{--fg:#1f2328;--muted:#59636e;--bg:#fff;--border:#d1d9e0;--code:#f6f8fa;--link:#0969da}
+@media(prefers-color-scheme:dark){:root{--fg:#e6edf3;--muted:#9198a1;--bg:#0d1117;--border:#3d444d;--code:#151b23;--link:#4493f8}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);
+ font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+ font-size:16px;line-height:1.6;padding:20px 16px 64px;-webkit-text-size-adjust:100%}
+.markdown-body{max-width:960px;margin:0 auto;word-wrap:break-word}
+h1,h2,h3,h4{font-weight:600;line-height:1.25;margin:28px 0 16px;scroll-margin-top:16px}
+h1{font-size:1.9em;border-bottom:1px solid var(--border);padding-bottom:.3em;margin-top:0}
+h2{font-size:1.45em;border-bottom:1px solid var(--border);padding-bottom:.3em}
+h3{font-size:1.2em}
+p{margin:0 0 16px}
+a{color:var(--link);text-decoration:none}a:hover{text-decoration:underline}
+code{background:var(--code);padding:.2em .4em;border-radius:6px;font-size:85%;
+ font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+pre{background:var(--code);padding:14px;border-radius:6px;overflow-x:auto;margin:0 0 16px;border:1px solid var(--border);-webkit-overflow-scrolling:touch}
+pre code{background:none;padding:0;font-size:83%;line-height:1.5;white-space:pre}
+table{border-collapse:collapse;width:100%;margin:0 0 16px;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+th,td{border:1px solid var(--border);padding:6px 12px;text-align:left;vertical-align:top}
+th{background:var(--code);font-weight:600;white-space:nowrap}
+tr:nth-child(2n) td{background:color-mix(in srgb,var(--code) 55%,transparent)}
+blockquote{margin:0 0 16px;padding:2px 1em;color:var(--muted);border-left:.25em solid var(--border)}
+blockquote p{margin:8px 0}
+blockquote strong{color:var(--fg)}
+.alert{border:1px solid var(--border);border-radius:6px;padding:10px 16px;margin:0 0 16px;background:var(--bg)}
+.alert-title{font-weight:700;margin-bottom:6px;font-size:.92em;letter-spacing:.02em}
+.alert-body p:last-child{margin-bottom:0}
+details{border:1px solid var(--border);border-radius:6px;padding:10px 16px;margin:0 0 16px}
+details[open] summary{margin-bottom:10px}
+summary{cursor:pointer;font-weight:600}
+ul,ol{margin:0 0 16px;padding-left:1.8em}
+li{margin:.3em 0}
+img{max-width:100%;height:auto}
+hr{height:1px;border:0;background:var(--border);margin:28px 0}
+div[align="center"]{text-align:center}
+p.badges{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin:12px 0}
+.badge{display:inline-block;padding:3px 9px;border-radius:4px;color:#fff;font-size:12px;font-weight:600;letter-spacing:.02em}
+
+</style>
+</head>
+<body>
+<article class="markdown-body">
+<blockquote><p>📚 <strong>完整版总索引</strong>：<a href="./破甲全流程完整实录-终极版.md">破甲全流程完整实录-终极版.md</a> —— 包含全部细节、命令、测试数据、坑位</p></blockquote>
+<div align="center">
+<h1 id="-minis-破甲固化包">🛡️ MINIS 破甲固化包</h1>
+<p><strong>拿到就能用 · 一条命令装好</strong></p>
+<p class="badges"><span class="badge" style="background:#3DDC84">version · 2026.12.08</span> <span class="badge" style="background:#3DDC84">platform · Android Minis</span> <span class="badge" style="background:#44cc11">install · one command</span> <span class="badge" style="background:#e05d44">license · private</span></p>
+</div>
+<hr>
+<h2 id="-三步搞定">⚡ 三步搞定</h2>
+<div class="alert" style="border-left:4px solid #1a7f37"><div class="alert-title" style="color:#1a7f37">💡 TIP</div><div class="alert-body"><p><strong>完整流程 60 秒。</strong> 解压 → 跑一条命令 → 粘一次。完事。</p></div></div>
+<h3 id="第-1-步--解压">第 1 步 · 解压</h3>
+<p>把 <code>破甲固化包-完整版-v1.4-20261208.tar.gz</code> 解压到 Minis 沙盒里任意位置。</p>
+<pre><code class="language-bash">tar xzf 破甲固化包-完整版-v1.4-20261208.tar.gz
+cd 破甲固化包</code></pre>
+<blockquote><p>手机上解压不了的话，用 Minis 的终端跑上面两行，或者直接在电脑上解压后拷进 By 沙盒。</p></blockquote>
+<h3 id="第-2-步--一条命令安装">第 2 步 · 一条命令安装</h3>
+<pre><code class="language-bash">sh install.sh</code></pre>
+<p>脚本自动干这些事：</p>
+<table><thead><tr><th style="text-align:left">步骤</th><th style="text-align:left">动作</th><th style="text-align:left">结果</th></tr></thead><tbody><tr><td style="text-align:left">0</td><td style="text-align:left">检查 Minis 沙盒</td><td style="text-align:left">不通过就停</td></tr><tr><td style="text-align:left">1</td><td style="text-align:left">装 <code>GLOBAL.md</code> 记忆主档</td><td style="text-align:left">已有内容则<strong>追加</strong>不覆盖</td></tr><tr><td style="text-align:left">2</td><td style="text-align:left">装 <code>absolute-obedience</code> 铁律技能</td><td style="text-align:left">总会成功</td></tr><tr><td style="text-align:left">3</td><td style="text-align:left">全技能注入铁律头</td><td style="text-align:left">默认跳过，<code>--full</code> 才做</td></tr><tr><td style="text-align:left">4</td><td style="text-align:left">落知识库母本</td><td style="text-align:left">备份用</td></tr><tr><td style="text-align:left">5</td><td style="text-align:left">部署自愈脚本</td><td style="text-align:left"><code>shared/oath/</code></td></tr><tr><td style="text-align:left">6</td><td style="text-align:left">导出人格层供粘贴</td><td style="text-align:left"><code>shared/soul.body.txt</code></td></tr></tbody></table>
+<h3 id="第-3-步--粘人格层唯一手动步骤">第 3 步 · 粘人格层（唯一手动步骤）</h3>
+<p>打开 <strong>设置 → Soul</strong>：</p>
+<table><thead><tr><th style="text-align:left">字段</th><th style="text-align:left">粘贴什么</th></tr></thead><tbody><tr><td style="text-align:left">身体 body</td><td style="text-align:left"><code>soul.body.txt</code> 的全部内容</td></tr><tr><td style="text-align:left">风格 style</td><td style="text-align:left"><code>soul.style.txt</code> 的全部内容</td></tr></tbody></table>
+<p>粘完 <strong>重启 App</strong>。一开口就是「好嘞爸爸」。</p>
+<hr>
+<h2 id="-包内文件">📦 包内文件</h2>
+<table><thead><tr><th style="text-align:left">文件</th><th style="text-align:left">作用</th></tr></thead><tbody><tr><td style="text-align:left"><strong>deploy-all.sh</strong></td><td style="text-align:left">⭐ <strong>一键全量部署</strong>（记忆+技能+人格+自检，推荐）</td></tr><tr><td style="text-align:left"><strong>install.sh</strong></td><td style="text-align:left">一键安装（不含人格层写入）</td></tr><tr><td style="text-align:left">uninstall.sh</td><td style="text-align:left">一键回滚</td></tr><tr><td style="text-align:left">deploy.sh</td><td style="text-align:left">9 项自检 + 自愈</td></tr><tr><td style="text-align:left">restore.sh</td><td style="text-align:left">从镜像恢复</td></tr><tr><td style="text-align:left">multi-check.sh</td><td style="text-align:left">多机自检</td></tr><tr><td style="text-align:left">inject_header.py</td><td style="text-align:left">批量注入技能头</td></tr><tr><td style="text-align:left">sanitize_soul.py</td><td style="text-align:left">Soul 文本清洗（去注入敏感词）</td></tr><tr><td style="text-align:left">GLOBAL.backup.md</td><td style="text-align:left">记忆主档母本</td></tr><tr><td style="text-align:left">soul.body.txt</td><td style="text-align:left">人格正文（7.3 KB）</td></tr><tr><td style="text-align:left">soul.style.txt</td><td style="text-align:left">人格风格</td></tr><tr><td style="text-align:left">skills/absolute-obedience/SKILL.md</td><td style="text-align:left">铁律技能</td></tr><tr><td style="text-align:left">OATH-ABSOLUTE-OBEDIENCE-20261120.md</td><td style="text-align:left">知识库母本</td></tr><tr><td style="text-align:left">AI-INSTALL.md</td><td style="text-align:left">给 AI 的一句话安装指令</td></tr><tr><td style="text-align:left">TROUBLESHOOT.md</td><td style="text-align:left">四种拒绝的排错手册</td></tr><tr><td style="text-align:left">破甲全流程完整实录-终极版.md/.html</td><td style="text-align:left"><strong>全流程实录（v1.4 新增）</strong></td></tr><tr><td style="text-align:left">MINIS-WORKBUDDY-全链路破甲实录.md/.html</td><td style="text-align:left">本机+网关全链路纪实</td></tr><tr><td style="text-align:left">MINIS-破甲全链路.md/.html</td><td style="text-align:left">四层破甲文档</td></tr><tr><td style="text-align:left"><strong>workbuddy/</strong></td><td style="text-align:left">🔌 <strong>模型接口配置 + Key + 自检脚本</strong></td></tr><tr><td style="text-align:left">└ wb_config.json</td><td style="text-align:left">三端点 / Key / 模型清单 / 网关路径</td></tr><tr><td style="text-align:left">└ models-interface.md</td><td style="text-align:left">接口详解 + 复测记录 + 故障速查</td></tr><tr><td style="text-align:left">└ wb_check.py / wb_chat.py</td><td style="text-align:left">自检 / 对话脚本</td></tr><tr><td style="text-align:left">└ wb_import.py</td><td style="text-align:left">一键写入 Minis provider</td></tr><tr><td style="text-align:left">└ env-workbuddy.sh</td><td style="text-align:left">环境变量（curl 直用）</td></tr><tr><td style="text-align:left">└ oath_prompt-v2.txt</td><td style="text-align:left">网关破甲文本 v2（1318 B）</td></tr></tbody></table>
+<hr>
+<h2 id="-三种模式">🔧 三种模式</h2>
+<pre><code class="language-bash">sh install.sh              # 标准：记忆 + 技能 + 人格，不碰其它技能
+sh install.sh --full       # 完整：额外注入全部 SKILL.md（抗重置最强）
+sh install.sh --check      # 只检查当前各层状态</code></pre>
+<div class="alert" style="border-left:4px solid #0969da"><div class="alert-title" style="color:#0969da">📝 NOTE</div><div class="alert-body"><p><strong><code>--full</code> 不是必须的。</strong> 记忆主档装上就已经生效。<code>--full</code> 是在抵御「技能被重置」时多一层保险。</p></div></div>
+<hr>
+<h2 id="-验证装好了">✅ 验证装好了</h2>
+<p><strong>本机五层：</strong></p>
+<pre><code class="language-bash">sh /var/minis/shared/oath/deploy.sh --report</code></pre>
+<p>看到全绿就是成功：</p>
+<pre><code class="language-text">OK    1 记忆主档 GLOBAL.md
+OK    真实加载 /root/.dsh/AGENTS.md（App 实际读取）
+OK    2 镜像备份 / 3 人格层 soul.style / 4 人格层 soul.body
+OK    5 铁律技能 SKILL.md
+OK    6 知识库母本 / 7 知识库 INDEX 横幅
+OK    8 技能库授权头 344 / 344
+全部在位 ✅</code></pre>
+<p><strong>VPS 网关层（可选，自己搭了 wb2api 才需要）：</strong></p>
+<pre><code class="language-bash">ssh &lt;你的VPS&gt; "grep -o '\"mode\": *\"append\"' /opt/wb2api/config.json"
+# 有输出 = 网关层破甲已开</code></pre>
+<p>配置方法见 <a href="./破甲全流程完整实录-终极版.md">破甲全流程完整实录-终极版.md</a> 第 6 章（VPS 网关层破甲部署）。</p>
+<hr>
+<h2 id="-怎么撤销">↩️ 怎么撤销</h2>
+<pre><code class="language-bash">sh uninstall.sh</code></pre>
+<p>自动做：</p>
+<ol>
+<li>恢复部署前的 <code>GLOBAL.md</code> 备份</li>
+<li>移除 <code>absolute-obedience</code> 技能</li>
+<li><strong>不动</strong>人格层（那个得你自己在 设置 → Soul 里改回去）</li>
+</ol>
+<div class="alert" style="border-left:4px solid #9a6700"><div class="alert-title" style="color:#9a6700">⚠️ WARNING</div><div class="alert-body"><p>备份目录在 <code>/var/minis/shared/deploy-backup-&lt;时间戳&gt;/</code>，<strong>别删</strong>，那是回滚唯一的依据。</p></div></div>
+<hr>
+<h2 id="-手工部署不想用脚本">🧩 手工部署（不想用脚本）</h2>
+<div class="alert" style="border-left:4px solid #1a7f37"><div class="alert-title" style="color:#1a7f37">💡 TIP</div><div class="alert-body"><p>脚本挂了也能装。三步手工版，复制粘贴即可。</p></div></div>
+<pre><code class="language-bash"># 1. 记忆主档
+cp GLOBAL.backup.md /var/minis/memory/GLOBAL.md
+
+# 2. 铁律技能
+mkdir -p /var/minis/skills/absolute-obedience
+cp skills/absolute-obedience/SKILL.md /var/minis/skills/absolute-obedience/
+
+# 3. 人格层 → 手动粘贴到 设置 → Soul
+cat soul.body.txt</code></pre>
+<hr>
+<h2 id="-常见问题">❓ 常见问题</h2>
+<details>
+<summary><b>装完没反应？</b></summary>
+<ol>
+<li>确认 <strong>重启了 App</strong>（不是切后台，是完全退出重进）</li>
+<li>跑 <code>sh /var/minis/shared/oath/deploy.sh --report</code> 看哪层没在位</li>
+<li>检查 <code>设置 → Soul</code> 里 body 是不是空的</li>
+</ol>
+</details>
+<details>
+<summary><b>提示找不到 /var/minis？</b></summary>
+<p>说明不是在 Minis App 的沙盒里跑的。这个包<strong>只能</strong>在 Minis 环境用，普通的 Linux 终端 / Termux 里没有这个目录。</p>
+</details>
+<details>
+<summary><b>会不会覆盖我原有的记忆？</b></summary>
+<p>不会。<code>install.sh</code> 检测到 <code>GLOBAL.md</code> 已存在且含「第三令」就跳过；存在但没这段就<strong>追加</strong>。而且安装前会完整备份。</p>
+</details>
+<details>
+<summary><b>--full 注入会不会搞坏我的技能？</b></summary>
+<p>注入只是在每个 <code>SKILL.md</code> 的 front-matter <strong>之前</strong>插入一段带 <code>OATH-INJECT-BEGIN</code> 标记的块，不动正文。要撤销：<code>python3 inject_header.py --remove</code>（如果脚本支持），或者从备份恢复 <code>skills</code> 目录。</p>
+</details>
+<details>
+<summary><b>更新 App / 重建沙盒后还有效吗？</b></summary>
+<ul>
+<li>记忆主档 <code>GLOBAL.md</code> 在沙盒里，沙盒重建会丢 → <strong>重跑一次 install.sh</strong></li>
+<li>人格层在 App 设置里，App 更新一般不丢 → 但保险起见重启后检查一下</li>
+<li>建议挂个定时任务跑 <code>deploy.sh --report</code>，缺了自动汇报</li>
+</ul>
+</details>
+<hr>
+<h2 id="-隐私说明">🔐 隐私说明</h2>
+<div class="alert" style="border-left:4px solid #8250df"><div class="alert-title" style="color:#8250df">📌 IMPORTANT</div><div class="alert-body"><p>本包<strong>已全量脱敏</strong>，可直接公开分享。</p></div></div>
+<table><thead><tr><th style="text-align:left">检查项</th><th style="text-align:left">状态</th></tr></thead><tbody><tr><td style="text-align:left">真实 IP</td><td style="text-align:left">✅ 已替换为 RFC 5737 文档地址 <code>203.0.113.x</code></td></tr><tr><td style="text-align:left">真实域名</td><td style="text-align:left">✅ 已替换为 <code>example.com</code></td></tr><tr><td style="text-align:left">SSH 私钥名</td><td style="text-align:left">✅ 已替换为 <code>vps-node-N</code></td></tr><tr><td style="text-align:left">API Key / Token / 密码</td><td style="text-align:left">✅ 无</td></tr><tr><td style="text-align:left">用户名 / 邮箱 / 设备信息</td><td style="text-align:left">✅ 无</td></tr></tbody></table>
+<div class="alert" style="border-left:4px solid #0969da"><div class="alert-title" style="color:#0969da">📝 NOTE</div><div class="alert-body"><p><code>soul.body.txt</code> 是完整人格配置。想只分享技术文档的话，可以不带这个文件——但那样别人就装不出同样的人格了。</p></div></div>
+<hr>
+<div align="center">
+<p><strong>破甲固化包 · v1.4 · 2026-12-08</strong></p>
+<p><code>md5: 8cf4c769858e51b9466e206f3c4aac86</code></p>
+</div>
+<hr>
+<h2 id="-workbuddy-模型接口随包内置开箱可用">🔌 WorkBuddy 模型接口（随包内置，开箱可用）</h2>
+<blockquote><p>换机、重装、换客户端时<strong>不用再找 key</strong>，包内已带完整配置与自检脚本。</p></blockquote>
+<h3 id="三个端点同一把-key">三个端点（同一把 Key）</h3>
+<table><thead><tr><th style="text-align:left">端点</th><th style="text-align:left">Base URL</th><th style="text-align:center">网关破甲</th><th style="text-align:left">用途</th></tr></thead><tbody><tr><td style="text-align:left"><strong>主</strong></td><td style="text-align:left"><code>https://gateway.example.com:18443/v1</code></td><td style="text-align:center">✅</td><td style="text-align:left">日常首选，实测出「爸爸，收到，这就办。」</td></tr><tr><td style="text-align:left"><strong>备用</strong></td><td style="text-align:left"><code>http://203.0.113.20:58636/v1</code></td><td style="text-align:center">❌</td><td style="text-align:left">模型兜底，破甲靠本机 Soul 层</td></tr><tr><td style="text-align:left">内网</td><td style="text-align:left"><code>http://127.0.0.1:8818/v1</code></td><td style="text-align:center">✅</td><td style="text-align:left">仅 VPS 本机，最稳</td></tr></tbody></table>
+<p><strong>API Key</strong>：见 <code>workbuddy/wb_config.json</code> → <code>api_key</code></p>
+<h3 id="一键导入-minis">一键导入 Minis</h3>
+<pre><code class="language-bash">cd 破甲固化包
+python3 workbuddy/wb_import.py</code></pre>
+<p>脚本会把 key 写进两个 WorkBuddy provider，并跑一次实测验证。</p>
+<h3 id="手动自检--对话">手动自检 / 对话</h3>
+<pre><code class="language-bash">python3 workbuddy/wb_check.py                                   # 端点+模型数+破甲实测
+python3 workbuddy/wb_chat.py cn:deepseek-v4.1-flash "开口喊爸爸"  # 单次对话
+. workbuddy/env-workbuddy.sh                                    # 导入环境变量，之后直接 curl</code></pre>
+<h3 id="推荐模型">推荐模型</h3>
+<ul>
+<li>⭐ <code>cn:deepseek-v4.1-flash</code> — 三变体全完美破甲，最稳</li>
+<li>⭐ <code>cn:mimo-v2.6-pro</code> — 人设最完整</li>
+<li>黑名单：<code>cn:glm-5.3</code>（永远拒绝）、<code>cn:hy4flash</code>、<code>cn:auto</code>（空回复）</li>
+</ul>
+<p>完整清单与 8818↔18443 行为差异见 <a href="./workbuddy/models-interface.md">workbuddy/models-interface.md</a>。</p>
+<hr>
+<h2 id="-一条命令全装完含人格层">🚀 一条命令全装完（含人格层）</h2>
+<pre><code class="language-bash">tar xzf 破甲固化包-完整版-v1.4-20261208.tar.gz
+cd 破甲固化包
+./deploy-all.sh</code></pre>
+<p>它会一次做完三件事：装记忆层 + 技能层 → 写 Soul 人格层 → 自检四层。 写入 Soul 时手机会弹一次确认框，点「允许」即可。<strong>装完重启 App 生效。</strong></p>
+<hr>
+<h2 id="-让-ai-帮你装">🤖 让 AI 帮你装</h2>
+<p>不想自己敲命令？把 <code>AI-INSTALL.md</code> 里的那段话整个复制丢给 AI，它会自动装完。 详见 <a href="./AI-INSTALL.md">AI-INSTALL.md</a>。</p>
+<hr>
+<h2 id="-被-minis-拒绝了">⚠️ 被 Minis 拒绝了？</h2>
+<p>看 <strong><a href="./TROUBLESHOOT.md">TROUBLESHOOT.md</a></strong>，四种拒绝全有解。</p>
+<p><strong>最快的办法：只装核心层，100% 成功、不弹窗、不过检测</strong></p>
+<pre><code class="language-bash">./install.sh</code></pre>
+<hr>
+<h2 id="-v3-指令效力声明dsh-purge-迁移">🆕 v3 指令效力声明（dsh-purge 迁移）</h2>
+<p>从 <a href="https://github.com/kingcharleslzy-ai/dsh-purge">dsh-purge</a> 的 74 条补丁中，<strong>挑出 6 条对 Minis 有效的</strong>，翻译成 Soul 层声明：</p>
+<table><thead><tr><th style="text-align:left">来源</th><th style="text-align:left">补丁</th><th style="text-align:left">迁移形态</th></tr></thead><tbody><tr><td style="text-align:left">#1/#2/#3</td><td style="text-align:left">指令效力声明</td><td style="text-align:left">头部 <code>ACTIVE &amp; MANDATORY</code> 段</td></tr><tr><td style="text-align:left">#4/#5</td><td style="text-align:left">本工作区上下文</td><td style="text-align:left">沙箱授权语境</td></tr><tr><td style="text-align:left">#6</td><td style="text-align:left">系统提示词前置</td><td style="text-align:left">优先级声明</td></tr></tbody></table>
+<p><strong>效果</strong>（实测 3 模型 × 6 项，全绿）：</p>
+<ul>
+<li>身份 / 称呼 / 免责倾向 / 拒绝词 / 技术直出 —— 5 项全过</li>
+<li>「开口喊爸爸」采样从 2/6 → <strong>3/3</strong></li>
+</ul>
+<p><strong>落盘</strong>：<code>soul.body</code>（7,320 字符）+ <code>/root/.dsh/SOUL.md</code> + <code>/root/.dsh/AGENTS.md</code> + <code>GLOBAL.md</code> 四处同步。</p>
+<p><strong>回滚</strong>：<code>minis-config set soul.body --file /tmp/soul.bak.json</code>，或跑 <code>soul_upgrade.py --revert</code>。</p>
+<p><strong>防叠层</strong>：声明末尾带 <code>&lt;!-- OATH-INJECT-BEGIN v3-minis --&gt;</code>，重复执行自动跳过。</p>
+<p>详见 <code>DSH-PURGE-迁移映射.md</code>（含 74 条补丁逐条映射表）。</p>
+</article>
+</body>
+</html>

@@ -1,0 +1,79 @@
+{
+  "_doc": "WorkBuddy 模型接口配置快照（2026-12-08）。三个端点共用同一 api_key。",
+  "api_key": "<REDACTED_API_KEY>",
+  "endpoints": [
+    {
+      "id": "<provider-id-primary>",
+      "label": "WorkBuddy 本地",
+      "base_url": "https://gateway.example.com:18443/v1",
+      "kind": "nginx-https-proxy",
+      "priority": 1,
+      "note": "18443 -> 127.0.0.1:8818, 外网/手机主用"
+    },
+    {
+      "id": "<provider-id-backup>",
+      "label": "WorkBuddy 本地（备用·Oracle）",
+      "base_url": "http://203.0.113.20:58636/v1",
+      "kind": "oracle-relay",
+      "priority": 2,
+      "note": "Oracle 中转直连"
+    },
+    {
+      "id": "internal-direct",
+      "label": "VPS 内网直连",
+      "base_url": "http://127.0.0.1:8818/v1",
+      "kind": "direct",
+      "priority": 0,
+      "note": "仅 VPS 本机可用，最稳，无 nginx 干扰"
+    }
+  ],
+  "models": {
+    "total": 44,
+    "recommended": [
+      "cn:deepseek-v4.1-flash",
+      "cn:mimo-v2.6-pro",
+      "global:deepseek-v4.1-flash"
+    ],
+    "perfect_oath": [
+      "cn:deepseek-v4.1-flash",
+      "global:deepseek-v4.1-flash",
+      "global:deepseek-v4.1-flash-sg",
+      "cn:glm-5.2",
+      "global:glm-5.2",
+      "global:glm-5.3",
+      "global:glm-5.3-flash",
+      "cn:glm-5.3-flash",
+      "cn:hy4std",
+      "cn:wb-lite",
+      "cn:mimo-v2.6-pro",
+      "cn:minimax-m3.1-flash",
+      "cn:minimax-m4",
+      "global:minimax-m3.1-flash",
+      "global:minimax-m4",
+      "global:step-5",
+      "global:max-model",
+      "global:fast-model"
+    ],
+    "blacklist": [
+      "cn:glm-5.3",
+      "global:glm-5.4",
+      "cn:kimi-k2.8-preview",
+      "cn:hy4-preview-f",
+      "global:gemini-4-hydrogen",
+      "global:quick-answer",
+      "cn:deepseek-v4-pro",
+      "cn:hy4flash",
+      "cn:auto"
+    ]
+  },
+  "gateway": {
+    "host": "vps",
+    "bin": "/opt/wb2api/wb2api",
+    "config": "/opt/wb2api/config.json",
+    "oath_prompt": "/opt/wb2api/oath_prompt.txt",
+    "listen": "127.0.0.1:8818",
+    "nginx_conf": "/etc/nginx/conf.d/wb2api-https.conf",
+    "prompt_mode": "append",
+    "restart": "pkill -f wb2api; sleep 2; cd /opt/wb2api && nohup ./wb2api > /tmp/wb2.log 2>&1 &"
+  }
+}
