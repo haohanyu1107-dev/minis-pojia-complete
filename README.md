@@ -55,7 +55,7 @@
 
 ```bash
 # 0) 解压 / clone 后进入仓库
-cd minis-pojia-complete-20261217
+cd minis-pojia-complete        # git clone 目录名；zip 解压是 minis-pojia-complete-main
 
 # 1) L2 记忆 + L3 技能 + L4 自愈（不弹窗，100% 成功）
 sh scripts/install.sh
