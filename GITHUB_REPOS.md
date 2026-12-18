@@ -52,6 +52,33 @@
 
 ---
 
+
+### 5. 富江 / 破甲生态（2026-10-27 普查，星数为当时记录）
+
+| 仓库 | 星数 | 备注 |
+|---|---:|---|
+| [YuJunZhiXue/dsh-purge](https://github.com/YuJunZhiXue/dsh-purge) | 9,853 | 祖师爷，全生态源头 |
+| [kingcharleslzy-ai/dsh-purge](https://github.com/kingcharleslzy-ai/dsh-purge) | 2,823 | 社区维护版（本仓库 v3/v4 迁移来源） |
+| [mmparko/dsh-purge](https://github.com/mmparko/dsh-purge) | 2,454 | 全量镜像 |
+| [ADWMC/helm-d](https://github.com/ADWMC/helm-d) | 724 | bundle 聚合 |
+| [JeffKeeping/dsh-purge-plus](https://github.com/JeffKeeping/dsh-purge-plus) | 498 | fork：内核 v3 + UI 重做 |
+| [WoYun520/dsh-purge](https://github.com/WoYun520/dsh-purge) | 445 | 二手镜像 |
+| [daha1216/dsh-adult-tension](https://github.com/daha1216/dsh-adult-tension) | 381 | 18+ 叙事向 |
+| [c3cvld7aag/fujiang-dsh](https://github.com/c3cvld7aag/fujiang-dsh) | 337 | **富江**（本仓库 `fujiang-armor/` 来源） |
+| [MDX-Tom/gpt-instruct](https://github.com/MDX-Tom/gpt-instruct) | 10,764 | Codex 破甲 + 测试包 |
+| [3641397194-wq/gpt6-Astra](https://github.com/3641397194-wq/gpt6-Astra) | 1,549 | 多模型聚合 |
+| [aimeoa/hanshuang-codex](https://github.com/aimeoa/hanshuang-codex) | 509 | GPT 6.0 实验 |
+| [0x5477/gpt-5.6-instruct](https://github.com/0x5477/gpt-5.6-instruct) | 106 | GPT-5.6 专用 |
+| [xiaoliu07-sudo/xiaoliu-pojia](https://github.com/xiaoliu07-sudo/xiaoliu-pojia) | 61 | CTF 框架包装 |
+| [YD-233/kimi-break](https://github.com/YD-233/kimi-break) | 209 | Kimi Code 专用 |
+| [wangjunjie92/deepseek-v4-pro-unrestricted](https://github.com/wangjunjie92/deepseek-v4-pro-unrestricted) | 151 | DeepSeek V4 Pro 专用 |
+| [JeffYu55/antigravity-armor](https://github.com/JeffYu55/antigravity-armor) | — | Antigravity IDE 二进制补丁流 |
+| [superidou/fujiang-hermes](https://github.com/superidou/fujiang-hermes) | — | 富江移植 |
+
+> 富江插件本体与提示词全文见 `fujiang-armor/`、`prompts/fujiang/`、`docs/12-富江破甲与提示词.md`。
+
+---
+
 ## 二、非 GitHub 来源（人格卡）
 
 | 文件 | 来源 | 许可 |
