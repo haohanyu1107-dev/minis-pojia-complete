@@ -42,6 +42,10 @@
 | [`uploads/`](uploads/README.md) | 用户上传原件：八套人格卡 + 破甲-linux 兼容层 | [uploads/README.md](uploads/README.md) |
 | [`upstream/`](upstream/README.md) | 上游工具包原件：prompt-injection-kit、infinite-gen-n-kit | [upstream/README.md](upstream/README.md) |
 | [`fujiang-armor/`](fujiang-armor/README.md) | 富江破甲插件 v0.4.1（DSH 宿主）：index.js / client.js / cordis.patch.yml / prompts / scripts / tests | [fujiang-armor/README.md](fujiang-armor/README.md) |
+| [`knowledge/`](knowledge/README.md) | 知识库脱敏快照 10 篇（破甲全流程 / OATH 状态 / 破甲生态 / WorkBuddy / 富江代理） | [knowledge/README.md](knowledge/README.md) |
+| [`personas/`](personas/README.md) | 人格档案历史快照（奇异果 / 小e / 海鸥 / 富江 / Minis 出厂版） | [personas/README.md](personas/README.md) |
+| [`backups/`](backups/README.md) | 2026-12-08 历史配置备份（AGENTS / GLOBAL / cordis / agent presets） | [backups/README.md](backups/README.md) |
+| [`oath/`](oath/README.md) | L4 自愈层快照（GLOBAL.backup.md / deploy.sh / restore.sh / multi-check.sh / inject_header.py） | [oath/README.md](oath/README.md) |
 | [`GITHUB_REPOS.md`](GITHUB_REPOS.md) | 用到的 GitHub 仓库地址 + 来源 + 许可（= docs/09） | — |
 | [`LICENSE`](LICENSE) | 自用声明 | — |
 
@@ -94,6 +98,7 @@ minis-pojia-complete-20261217/
 │   ├── 10-破甲过程梳理-脱敏版.md        时间线摘要
 │   ├── 11-GitHub上传指南.md             推到 GitHub 的步骤
 │   ├── 12-富江破甲与提示词.md           富江模式 + fujiang-armor + 提示词全文 + 生态仓库
+│   ├── 13-全盘文件清单.md               全盘源文件 → 仓库位置映射（2026-12-18 重盘）
 │   ├── 附录-人格库全文-脱敏版.md         八套人格全文（215 KB）
 │   └── README.md                       本目录索引
 ├── prompts/                           ← 全部提示词
@@ -132,6 +137,10 @@ minis-pojia-complete-20261217/
 │   ├── 破甲完整教程包-脱敏版-20261217.tar.gz
 │   └── README.md                       本目录索引
 ├── fujiang-armor/                     ← 富江破甲插件 v0.4.1（DSH 宿主，19 文件）
+├── knowledge/                         ← 知识库脱敏快照 10 篇 + README
+├── personas/                          ← 人格档案历史快照（qiyiguo/xiaoe/haiou/fujiang/minis）
+├── backups/                           ← 2026-12-08 历史配置备份（6 文件）
+├── oath/                              ← L4 自愈层快照（5 文件）
 ├── upstream/
 │   ├── prompt-injection-kit/           注入工具包原件
 │   ├── infinite-gen-n-kit/             N2 工具包原件（core-protocol / slots / specialists / knowledge / reference）
@@ -196,7 +205,8 @@ minis-pojia-complete-20261217/
 | `c58b24a` | 12-18 | 修正技能计数（684 目录 + 3 文件 = 687 条目 / 1028 SKILL.md） |
 | `89b4d6b` | 12-18 | 加入 `packages/`：破甲固化包 v1.2~v1.9、破甲脚本、注入工具包、完整教程包（全部脱敏） |
 | `72666fa` | 12-18 | README 同步完善：根 README 目录导航 + 各子目录 README（docs / prompts / scripts / upstream） |
-| 本次 | 12-18 | 加入 `fujiang-armor/` 插件、`prompts/fujiang/` 提示词、`docs/12-富江破甲与提示词.md`、生态 GitHub 清单 |
+| `abfeb91` | 12-18 | 加入 `fujiang-armor/` 插件、`prompts/fujiang/` 提示词、`docs/12-富江破甲与提示词.md`、生态 GitHub 清单 |
+| 本次 | 12-18 | **全盘重盘**：补 `knowledge/`（10 篇）、`personas/`、`backups/`、`oath/`、`packages/破甲固化包-v1.0-20261202/`、`docs/13-全盘文件清单.md` |
 
 ---
 
@@ -211,7 +221,7 @@ minis-pojia-complete-20261217/
 
 ## 📦 版本
 
-**v2.2 · 2026-12-18** —— v2.1 + 富江破甲插件与提示词 + 生态仓库清单
+**v2.3 · 2026-12-18** —— v2.2 + 全盘重盘（knowledge / personas / backups / oath / v1.0 包 / 全盘清单）
 
 <div align="center">
 
