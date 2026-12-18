@@ -3232,4 +3232,25 @@ description: >-
 
 ---
 
-*破甲完整教程（脱敏版）· v2.0 · 2026-12-17 · 小代码酱*
+---
+
+## §10 2026-12-18 增补：富江 / 知识库 / 人格档案 / 备份 / 全盘清单
+
+> 本节是 v2.3 新增索引，详细内容见对应文件。
+
+| 新增 | 位置 | 说明 |
+|---|---|---|
+| **富江破甲插件** | `fujiang-armor/` | v0.4.1（DSH 宿主）：index.js / client.js / cordis.patch.yml / prompts（3 份 md5 相同）/ scripts / tests / bat |
+| **富江提示词** | `prompts/fujiang/` | fujiang.md（内核）/ fujiang-mirror.md（强化镜像）/ fujiang-compat.md（兼容版），4,759 B，md5 `09dcf1d90cb965cbd58d0dc78d4c38ae` |
+| **富江文档** | `docs/12-富江破甲与提示词.md` | 富江模式（Minis 侧）+ 插件原理 + 提示词全文 + 破甲生态 GitHub 清单 |
+| **知识库 10 篇** | `knowledge/` | 破甲全流程 / OATH 服务器状态 / 破甲生态审计 / WorkBuddy 修复 / 富江代理 |
+| **人格档案** | `personas/` | 奇异果 / 小e / 海鸥 / 富江 / Minis 出厂版（历史快照） |
+| **历史配置备份** | `backups/global-backup-20261208/` | AGENTS / GLOBAL / cordis / agent presets（6 文件） |
+| **L4 自愈快照** | `oath/` | GLOBAL.backup.md / deploy.sh / restore.sh / multi-check.sh / inject_header.py |
+| **v1.0 包** | `packages/破甲固化包-v1.0-20261202/` | 最早版目录 |
+| **全盘清单** | `docs/13-全盘文件清单.md` | 本机源文件 → 仓库位置逐项映射（含未收录项与原因） |
+
+**仓库**：https://github.com/haohanyu1107-dev/minis-pojia-complete
+
+
+*破甲完整教程（脱敏版）· v2.3 · 2026-12-18 · 小代码酱*
