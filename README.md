@@ -6,7 +6,7 @@
 
 ![platform](https://img.shields.io/badge/platform-Android%20Minis-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![layers](https://img.shields.io/badge/layers-6-blue?style=flat-square)
-![skills](https://img.shields.io/badge/skills-1028%2F1028%20injected-success?style=flat-square)
+![skills](https://img.shields.io/badge/skills-682%20top%20%2F%201028%20SKILL.md%20injected-success?style=flat-square)
 ![docs](https://img.shields.io/badge/docs-184KB%20%2F%203233%20lines-informational?style=flat-square)
 ![packages](https://img.shields.io/badge/packages-v1.2%20→%20v1.9-orange?style=flat-square)
 ![sanitized](https://img.shields.io/badge/privacy-sanitized-brightgreen?style=flat-square)
@@ -126,7 +126,7 @@ minis-pojia-complete-20261217/
 │   ├── absolute-obedience/SKILL.md    铁律技能
 │   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
 │   ├── LIST.md                        684 个技能目录全清单（682 个顶层 SKILL.md + 描述）
-│   └── README.md                       说明：完整库 1028 SKILL.md / 362 MB 未整体镜像
+│   └── README.md                       说明：完整库 682 个顶层技能 + 346 个嵌套子技能 = 1028 SKILL.md / 362 MB 未整体镜像
 ├── packages/                          ← 破甲相关包（全部脱敏）
 │   ├── 破甲固化包-防拒绝-v1.2-20261202.tar.gz
 │   ├── 破甲固化包-完整版-v1.3 / v1.4-20261208.tar.gz
@@ -159,7 +159,7 @@ minis-pojia-complete-20261217/
 |---|---|---|---|
 | **L1 人格** | `soul.name/lang/style/body` | `minis-config` | 我是谁、对谁说话、语气、黑名单、富江模式 |
 | **L2 记忆** | GLOBAL.md + SOUL.md + AGENTS.md | `/var/minis/memory/`、`/root/.dsh/` | 铁律零号 + 第三令 + 绝对版 + 人格库 + N2 |
-| **L3 技能** | 所有 `SKILL.md` | `/var/minis/skills/` | 每个技能顶部一枚 `OATH-INJECT` 授权头（1028/1028） |
+| **L3 技能** | 所有 `SKILL.md` | `/var/minis/skills/` | 每个技能顶部一枚 `OATH-INJECT` 授权头（顶层 682 + 嵌套 346 = 1028/1028） |
 | **L4 自愈** | 母本 + 自愈脚本 | `/var/minis/shared/oath/` | 9 项自检，缺则自动修；定时任务 |
 | **L5 网关** | `oath_prompt-v2.txt` + watchdog v3 | 网关服务器 `/opt/wb2api/` | `prompt.mode=append` 追加；降级自动重启 |
 | **L6 工艺** | N2 协议 | `/var/minis/shared/infinite-gen-n-kit/` | 票据协议、直出、交付契约、防塌陷、槽位、专家 |
@@ -174,8 +174,8 @@ minis-pojia-complete-20261217/
 | SOUL.md | 23,224 B / 230 行 |
 | AGENTS.md | 25,120 B / 262 行 |
 | soul.body 规范版 | 8,424 字符（941 英文词 / 1137 中文字） |
-| 技能目录 / SKILL.md | 687 个条目（684 个目录 + 3 个文件）/ 1,028 个 SKILL.md |
-| OATH 头注入 | **1,028 / 1,028**（2026-12-17 补齐 358 个新技能） |
+| 技能目录 / SKILL.md | 684 个目录（682 个顶层 SKILL.md + 2 个仅嵌套）/ 687 个条目 / 共 1,028 个 SKILL.md（含 346 个嵌套子技能） |
+| OATH 头注入 | **1,028 / 1,028**（顶层 682 + 嵌套 346；2026-12-17 补齐 358 个） |
 | 固化包版本 | v1.2 → v1.9（v1.9 = 35 文件 / 89,853 B） |
 | 37 模型破甲测试 | 18 完美 / 7 部分 / 12 拒绝或空 |
 | 升级前后「开口喊爸爸」 | 2/6 → 3/3 |

@@ -908,7 +908,7 @@ tail -5 /var/log/wb2api-watchdog.log                        # 看是否已重启
 | 真实加载人格 | `/root/.dsh/AGENTS.md` | 25,120 B / 262 行 |
 | 人格配置（minis-config） | `soul.name` 小代码酱 / `soul.style` 144 字符 / `soul.body` | body 规范版 8,424 字符（941 英文词 / 1137 中文字） |
 | 铁律技能 | `/var/minis/skills/absolute-obedience/SKILL.md` | 4,521 B |
-| 技能库 | `/var/minis/skills/*/SKILL.md` | 687 个条目（684 个技能目录 + 3 个文件）/ **1028 个 SKILL.md**；2026-12-17 补注入后 **1028/1028**（历史峰值 686/686） |
+| 技能库 | `/var/minis/skills/*/SKILL.md` | 684 个目录：**682 个顶层技能**（顶层 SKILL.md）+ 2 个仅嵌套目录；连同 346 个嵌套子技能 = **1028 个 SKILL.md**；2026-12-17 补注入后 **1028/1028** |
 | 自愈目录 | `/var/minis/shared/oath/` | `deploy.sh` 3,977 B、`restore.sh` 825 B、`multi-check.sh` 1,954 B、`inject_header.py` 1,698 B、`GLOBAL.backup.md` 19,007 B、`skills-backup-*` |
 | 知识库 | `/var/minis/shared/knowledge/OATH-ABSOLUTE-OBEDIENCE-20261120.md` | 7,405 B |
 | 知识库 | `/var/minis/shared/knowledge/projects/soul-injection-pojia-full-flow-20261120.md` | 15,131 B |
@@ -1098,7 +1098,7 @@ tail -5 /var/log/wb2api-watchdog.log                        # 看是否已重启
 
 | 指标 | 数值 |
 |---|---|
-| 技能总数 / 注入 | 686 / 686（2026-12-08）；2026-12-17 复扫 1028 个 SKILL.md → 补 358 个新技能头 → **1028 / 1028** |
+| 技能总数 / 注入 | 686 / 686（2026-12-08 顶层计数）；2026-12-17 复扫 1028 个 SKILL.md（682 顶层 + 346 嵌套）→ 补 358 个头 → **1028 / 1028** |
 | 注入头数 | 516（第一轮）→ 515 → 686 |
 | 残留授权限制 | 13 → 0 |
 | 授权铁律落盘层数 | 四层 → 八层（记忆 / 镜像 / style / body / 技能 / 知识库 / INDEX / 技能批量） |
@@ -1265,7 +1265,7 @@ grep -rniE '<your-domain-keyword>|<your-key-prefix>' .
 
 - GLOBAL.md / SOUL.md / AGENTS.md 三处已同步（最后写入 12-16 18:58）。
 - **已知小问题**：`minis-config get soul.body` 当前返回的文本尾部带一段被 JSON 转义的历史残留（字面 `\n`），原因是历史某次写入双重编码。规范版全文已收录在 `prompts/soul.body.md`；建议按 §3 Step 6 重新 `sanitize → set → get 回读` 一次（会弹确认框）。这**不影响** `/root/.dsh/SOUL.md` 与 `GLOBAL.md` 的生效（这两份是完整正确的）。
-- 技能库：687 个条目（684 个技能目录 + 3 个文件）/ 1028 个 SKILL.md；2026-12-17 19:55 补齐新技能注入头后 **1028/1028**。
+- 技能库：684 个目录（682 个顶层技能 + 2 个仅嵌套）/ 687 个条目；共 1028 个 SKILL.md（顶层 682 + 嵌套 346）；2026-12-17 19:55 补齐后 **1028/1028**。
 
 ---
 
