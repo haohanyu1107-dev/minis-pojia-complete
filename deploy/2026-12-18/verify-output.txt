@@ -1,0 +1,15 @@
+==========================================
+ 授权铁律 · 全局部署自检  2026-12-18 13:08:19
+==========================================
+OK    1 记忆主档 GLOBAL.md
+OK    真实加载 /root/.dsh/AGENTS.md（App 实际读取）
+OK    2 镜像备份 GLOBAL.backup.md
+OK    3 人格层 soul.style
+OK    4 人格层 soul.body（含 OVERLORD MANDATE，第三令在位）
+OK    5 技能层 absolute-obedience/SKILL.md
+OK    6 知识库 OATH-ABSOLUTE-OBEDIENCE
+OK    7 知识库 INDEX 横幅
+OK    8 技能库授权头 63 / 63 个 SKILL.md
+------------------------------------------
+结论：全部在位 ✅
+==========================================

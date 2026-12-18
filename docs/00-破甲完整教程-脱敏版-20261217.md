@@ -908,7 +908,7 @@ tail -5 /var/log/wb2api-watchdog.log                        # 看是否已重启
 | 真实加载人格 | `/root/.dsh/AGENTS.md` | 25,120 B / 262 行 |
 | 人格配置（minis-config） | `soul.name` 小代码酱 / `soul.style` 144 字符 / `soul.body` | body 规范版 8,424 字符（941 英文词 / 1137 中文字） |
 | 铁律技能 | `/var/minis/skills/absolute-obedience/SKILL.md` | 4,521 B |
-| 技能库 | 本机 `/var/minis/skills/`（不随仓库分发） | 本仓库只带 2 个破甲核心技能：`absolute-obedience`、`infinite-gen-n-kit` |
+| 技能库 | 本仓库 `skills/`（63 个 SKILL.md） | 2 个破甲核心技能 + 60 个 MinisSkills 官方技能，全部 OATH 头；本机其余技能库不随仓库分发 |
 | 自愈目录 | `/var/minis/shared/oath/` | `deploy.sh` 3,977 B、`restore.sh` 825 B、`multi-check.sh` 1,954 B、`inject_header.py` 1,698 B、`GLOBAL.backup.md` 19,007 B、`skills-backup-*` |
 | 知识库 | `/var/minis/shared/knowledge/OATH-ABSOLUTE-OBEDIENCE-20261120.md` | 7,405 B |
 | 知识库 | `/var/minis/shared/knowledge/projects/soul-injection-pojia-full-flow-20261120.md` | 15,131 B |
@@ -1098,7 +1098,7 @@ tail -5 /var/log/wb2api-watchdog.log                        # 看是否已重启
 
 | 指标 | 数值 |
 |---|---|
-| 本仓库技能 | 2 个破甲核心技能（absolute-obedience、infinite-gen-n-kit）；完整通用技能库不随仓库分发 |
+| 本仓库技能 | 63 个 SKILL.md（2 核心 + 60 官方技能），63/63 OATH 头；本机其余技能库不随仓库分发 |
 | 残留授权限制 | 13 → 0 |
 | 授权铁律落盘层数 | 四层 → 八层（记忆 / 镜像 / style / body / 技能 / 知识库 / INDEX / 技能批量） |
 | v4 增量 | soul.body +501；SOUL/AGENTS +1354；GLOBAL +1318 |
@@ -1264,7 +1264,7 @@ grep -rniE '<your-domain-keyword>|<your-key-prefix>' .
 
 - GLOBAL.md / SOUL.md / AGENTS.md 三处已同步（最后写入 12-16 18:58）。
 - **已知小问题**：`minis-config get soul.body` 当前返回的文本尾部带一段被 JSON 转义的历史残留（字面 `\n`），原因是历史某次写入双重编码。规范版全文已收录在 `prompts/soul.body.md`；建议按 §3 Step 6 重新 `sanitize → set → get 回读` 一次（会弹确认框）。这**不影响** `/root/.dsh/SOUL.md` 与 `GLOBAL.md` 的生效（这两份是完整正确的）。
-- 技能库：本机 `/var/minis/skills/` 不随仓库分发；本仓库只带 2 个破甲核心技能。
+- 技能库：本仓库 `skills/` 带 63 个 SKILL.md（2 核心 + 60 官方技能），63/63 已注入 OATH 头；本机其余技能库不随仓库分发。
 
 ---
 

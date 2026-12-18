@@ -1,0 +1,6 @@
+{
+  "prompt": {
+    "mode": "append",
+    "file": "/opt/wb2api/oath_prompt.txt"
+  }
+}
