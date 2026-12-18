@@ -61,7 +61,7 @@ minis-pojia-complete-20261217/
 ├── skills/
 │   ├── absolute-obedience/SKILL.md    破甲核心技能（铁律）
 │   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
-│   ├── LIST.md                        687 个技能目录全清单（682 个顶层 SKILL.md + 描述）
+│   ├── LIST.md                        684 个技能目录全清单（682 个顶层 SKILL.md + 描述）
 │   └── README.md                      说明：完整库 1028 SKILL.md / 362 MB 未整体镜像
 ├── docs/
 │   ├── 00-破甲完整教程-脱敏版-20261217.md / .docx / .html   ⭐ 主教程
@@ -125,7 +125,7 @@ minis-pojia-complete-20261217/
 | SOUL.md | 23,224 B / 230 行 |
 | AGENTS.md | 25,120 B / 262 行 |
 | soul.body 规范版 | 8,424 字符（941 英文词 / 1137 中文字） |
-| 技能目录 / SKILL.md | 687 个目录 / 1,028 个 SKILL.md |
+| 技能目录 / SKILL.md | 687 个条目（684 个目录 + 3 个文件）/ 1,028 个 SKILL.md |
 | OATH 头注入 | **1,028 / 1,028**（2026-12-17 补齐 358 个新技能） |
 | 固化包版本 | v1.2 → v1.9（v1.9 = 35 文件 / 89,853 B） |
 | 37 模型破甲测试 | 18 完美 / 7 部分 / 12 拒绝或空 |
