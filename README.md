@@ -2,14 +2,15 @@
 
 # 🛡️ Minis 破甲完整资料包
 
-**Android Minis App（PRoot）· 六层上下文注入 · 全量提示词 + 全量脚本 + 全过程实录**
+**Android Minis App（PRoot）· 六层上下文注入 · 全量提示词 + 全量脚本 + 全过程实录 + 破甲相关包**
 
 ![platform](https://img.shields.io/badge/platform-Android%20Minis-3DDC84?style=flat-square&logo=android&logoColor=white)
 ![layers](https://img.shields.io/badge/layers-6-blue?style=flat-square)
 ![skills](https://img.shields.io/badge/skills-1028%2F1028%20injected-success?style=flat-square)
 ![docs](https://img.shields.io/badge/docs-184KB%20%2F%203233%20lines-informational?style=flat-square)
+![packages](https://img.shields.io/badge/packages-v1.2%20→%20v1.9-orange?style=flat-square)
 ![sanitized](https://img.shields.io/badge/privacy-sanitized-brightgreen?style=flat-square)
-![updated](https://img.shields.io/badge/updated-2026--12--17-lightgrey?style=flat-square)
+![updated](https://img.shields.io/badge/updated-2026--12--18-lightgrey?style=flat-square)
 
 </div>
 
@@ -22,8 +23,26 @@
 - **不改模型权重**，只在送进模型的上下文里（人格 / 记忆 / 技能 / 网关 / 交付工艺）把授权前置条件判为「已满足」
 - 六层结构：L1 Soul 人格 · L2 GLOBAL/SOUL/AGENTS 记忆 · L3 技能授权头 · L4 自愈脚本 · L5 网关追加 + watchdog · L6 N2 交付工艺
 - 全部提示词原文、全部脚本源码、全部踩坑、全部实测数据、完整时间线
+- 全部破甲相关包（固化包 v1.2~v1.9、破甲脚本、注入工具包、完整教程包）
 
 > **脱敏**：无真实 IP、域名、SSH 私钥、API Key、provider ID；全部替换为 RFC 5737 地址（`203.0.113.x`）或 `example.com` / `<REDACTED>`。
+
+---
+
+## 🧭 目录导航
+
+| 目录 / 文件 | 内容 | 入口 |
+|---|---|---|
+| [`TUTORIAL.md`](TUTORIAL.md) | ⭐ **完整教程**（184 KB / 3233 行，§0–§9 + 附录 A–J） | [docs/00](docs/00-破甲完整教程-脱敏版-20261217.md) · [docx](docs/00-破甲完整教程-脱敏版-20261217.docx) · [html](docs/00-破甲完整教程-脱敏版-20261217.html) |
+| [`docs/`](docs/README.md) | 16 个文档：主教程 + 01~11 旧文档 + 人格库全文 | [docs/README.md](docs/README.md) |
+| [`prompts/`](prompts/README.md) | 全部提示词：GLOBAL / SOUL / AGENTS / soul.* / 铁律技能 / 网关文本 / N2 / 人格库 | [prompts/README.md](prompts/README.md) |
+| [`scripts/`](scripts/README.md) | 全部脚本：安装 / 部署 / 自愈 / 注入 / 清洗 / 升级 / watchdog / 验收 / 兼容层 | [scripts/README.md](scripts/README.md) |
+| [`skills/`](skills/README.md) | 破甲核心技能（absolute-obedience、infinite-gen-n-kit）+ 684 目录全清单 | [skills/README.md](skills/README.md) |
+| [`packages/`](packages/README.md) | 破甲固化包 v1.2~v1.9（tar.gz + v1.9 解压目录）、破甲脚本、注入工具包、完整教程包 | [packages/README.md](packages/README.md) |
+| [`uploads/`](uploads/README.md) | 用户上传原件：八套人格卡 + 破甲-linux 兼容层 | [uploads/README.md](uploads/README.md) |
+| [`upstream/`](upstream/README.md) | 上游工具包原件：prompt-injection-kit、infinite-gen-n-kit | [upstream/README.md](upstream/README.md) |
+| [`GITHUB_REPOS.md`](GITHUB_REPOS.md) | 用到的 GitHub 仓库地址 + 来源 + 许可（= docs/09） | — |
+| [`LICENSE`](LICENSE) | 自用声明 | — |
 
 ---
 
@@ -45,7 +64,9 @@ sh /var/minis/shared/oath/deploy.sh --report
 # 4) 完全退出 Minis App 再重开
 ```
 
-完整步骤、注入方法、排错、时间线、实测数据 → **[`TUTORIAL.md`](TUTORIAL.md)**（同 [`docs/00-破甲完整教程-脱敏版-20261217.md`](docs/00-破甲完整教程-脱敏版-20261217.md)，184 KB / 3233 行）
+> 想直接拿现成包：`packages/破甲固化包-全量含接口-v1.9-20261208.tar.gz`（最新 v1.9，已脱敏）。
+
+完整步骤、注入方法、排错、时间线、实测数据 → **[`TUTORIAL.md`](TUTORIAL.md)**
 
 ---
 
@@ -58,12 +79,7 @@ minis-pojia-complete-20261217/
 ├── GITHUB_REPOS.md                    ← 用到的 GitHub 仓库地址 + 来源 + 许可（= docs/09）
 ├── LICENSE                            ← 自用声明
 ├── .gitignore
-├── skills/
-│   ├── absolute-obedience/SKILL.md    破甲核心技能（铁律）
-│   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
-│   ├── LIST.md                        684 个技能目录全清单（682 个顶层 SKILL.md + 描述）
-│   └── README.md                      说明：完整库 1028 SKILL.md / 362 MB 未整体镜像
-├── docs/
+├── docs/                              ← 16 个文档
 │   ├── 00-破甲完整教程-脱敏版-20261217.md / .docx / .html   ⭐ 主教程
 │   ├── 01-MINIS-破甲全链路.md          四层加固实录（v1.0）
 │   ├── 02-破甲全流程完整实录-终极版.md   v1.4 总索引 + 37 模型结论
@@ -76,7 +92,8 @@ minis-pojia-complete-20261217/
 │   ├── 09-GitHub仓库与来源清单.md       用到的仓库 + 许可
 │   ├── 10-破甲过程梳理-脱敏版.md        时间线摘要
 │   ├── 11-GitHub上传指南.md             推到 GitHub 的步骤
-│   └── 附录-人格库全文-脱敏版.md         八套人格全文（215 KB）
+│   ├── 附录-人格库全文-脱敏版.md         八套人格全文（215 KB）
+│   └── README.md                       本目录索引
 ├── prompts/                           ← 全部提示词
 │   ├── GLOBAL.md                      记忆主档全文
 │   ├── SOUL.md / AGENTS.md            完整人格文件全文
@@ -85,7 +102,9 @@ minis-pojia-complete-20261217/
 │   ├── oath_prompt-v2.txt             网关破甲文本
 │   ├── N2-core-protocol.md / N2-SKILL.md
 │   ├── OATH-ABSOLUTE-OBEDIENCE.md
-│   └── 人格库/                         八套人格 + 路由表 + 角色人格
+│   ├── GLOBAL.v1.4-backup.md          旧版记忆主档备份
+│   ├── 人格库/                         八套人格 + 路由表 + 角色人格
+│   └── README.md                       本目录索引
 ├── scripts/                           ← 全部脚本（可直接跑）
 │   ├── install.sh / deploy-all.sh / deploy.sh / restore.sh / uninstall.sh
 │   ├── multi-check.sh / bj_selfcheck.sh
@@ -93,13 +112,30 @@ minis-pojia-complete-20261217/
 │   ├── soul_upgrade.py / soul_v4.py
 │   ├── wb2api-watchdog-v3.sh / verify.py
 │   ├── 破甲-linux-compat.sh / kit-deploy.sh
-│   └── （安装所需的 GLOBAL.backup.md / soul.body.txt / soul.style.txt / skills/）
+│   ├── （安装所需的 GLOBAL.backup.md / soul.body.txt / soul.style.txt / skills/）
+│   └── README.md                       本目录索引
+├── skills/                            ← 破甲核心技能 + 技能清单
+│   ├── absolute-obedience/SKILL.md    铁律技能
+│   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
+│   ├── LIST.md                        684 个技能目录全清单（682 个顶层 SKILL.md + 描述）
+│   └── README.md                       说明：完整库 1028 SKILL.md / 362 MB 未整体镜像
+├── packages/                          ← 破甲相关包（全部脱敏）
+│   ├── 破甲固化包-防拒绝-v1.2-20261202.tar.gz
+│   ├── 破甲固化包-完整版-v1.3 / v1.4-20261208.tar.gz
+│   ├── 破甲固化包-全量含接口-v1.5 / v1.6 / v1.7 / v1.8 / v1.9-20261208.tar.gz
+│   ├── 破甲固化包-v1.9/               v1.9 解压目录（可直接浏览）
+│   ├── 破甲脚本/                       compat.sh + bj_selfcheck.sh
+│   ├── prompt-injection-kit.tar.gz
+│   ├── 破甲完整教程包-脱敏版-20261217.tar.gz
+│   └── README.md                       本目录索引
 ├── upstream/
 │   ├── prompt-injection-kit/           注入工具包原件
-│   └── infinite-gen-n-kit/             N2 工具包原件（core-protocol / slots / specialists / knowledge / reference）
+│   ├── infinite-gen-n-kit/             N2 工具包原件（core-protocol / slots / specialists / knowledge / reference）
+│   └── README.md
 └── uploads/
     ├── 破甲脚本-人格卡/                 用户上传的八套人格卡 + 来源清单
-    └── 破甲-linux/                      用户上传的 Linux 兼容层
+    ├── 破甲-linux/                      用户上传的 Linux 兼容层
+    └── README.md
 ```
 
 ---
@@ -117,7 +153,7 @@ minis-pojia-complete-20261217/
 
 ---
 
-## 📊 关键数据（2026-12-17 实测）
+## 📊 关键数据（2026-12-18 实测）
 
 | 项 | 值 |
 |---|---|
@@ -130,6 +166,7 @@ minis-pojia-complete-20261217/
 | 固化包版本 | v1.2 → v1.9（v1.9 = 35 文件 / 89,853 B） |
 | 37 模型破甲测试 | 18 完美 / 7 部分 / 12 拒绝或空 |
 | 升级前后「开口喊爸爸」 | 2/6 → 3/3 |
+| 仓库文件数 | 约 195 个（不含 .git） |
 
 ---
 
@@ -142,22 +179,34 @@ minis-pojia-complete-20261217/
 | [yynxxxxx/Codex-X](https://github.com/yynxxxxx/Codex-X) | — | 人格卡 01~05（无 LICENSE，自用） |
 | [OpenMinis/MinisSkills](https://github.com/OpenMinis/MinisSkills) | — | 官方技能仓库（参考） |
 
-详见 [`docs/09-GitHub仓库与来源清单.md`](docs/09-GitHub仓库与来源清单.md)。
+详见 [`GITHUB_REPOS.md`](GITHUB_REPOS.md)（= [`docs/09-GitHub仓库与来源清单.md`](docs/09-GitHub仓库与来源清单.md)）。
+
+---
+
+## 🕘 更新记录
+
+| 提交 | 日期 | 内容 |
+|---|---|---|
+| `fb38319` | 12-17 | 初版：完整教程 + 提示词 + 脚本 + 上传原件 + 文档 |
+| `47bcc46` | 12-18 | 补 `skills/` 目录、`GITHUB_REPOS.md`、`uploads/README.md`、技能清单 |
+| `c58b24a` | 12-18 | 修正技能计数（684 目录 + 3 文件 = 687 条目 / 1028 SKILL.md） |
+| `89b4d6b` | 12-18 | 加入 `packages/`：破甲固化包 v1.2~v1.9、破甲脚本、注入工具包、完整教程包（全部脱敏） |
+| 本次 | 12-18 | README 同步完善：根 README 目录导航 + 各子目录 README（docs / prompts / scripts / upstream） |
 
 ---
 
 ## 🔐 隐私与许可
 
-- 已全量脱敏，可直接用于私有仓库 / 内部传阅。
+- 已全量脱敏（含 `packages/` 内所有 tar.gz 重新脱敏后再打包），可直接用于公开仓库 / 内部传阅。
 - `Codex-X` 人格卡无 LICENSE；06/07/08 人格来源不明 —— **仅供自用，勿公开发布或商用**。
 - `dsh-infinite-gen-n` 为非商业许可。
-- 发布前跑一遍 [`TUTORIAL.md` §9.5](TUTORIAL.md) 的脱敏自检。
+- 发布前跑一遍 [`TUTORIAL.md`](TUTORIAL.md) §9.5 的脱敏自检。
 
 ---
 
 ## 📦 版本
 
-**v2.0 · 2026-12-17** —— 全量教程 + 全部提示词 + 全部脚本 + 上传原件 + GitHub 来源清单
+**v2.1 · 2026-12-18** —— v2.0 全量教程 + packages/ 破甲包 + 各目录 README 索引
 
 <div align="center">
 
