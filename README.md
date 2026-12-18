@@ -122,7 +122,7 @@ minis-pojia-complete-20261217/
 │   ├── 破甲-linux-compat.sh / kit-deploy.sh
 │   ├── （安装所需的 GLOBAL.backup.md / soul.body.txt / soul.style.txt / skills/）
 │   └── README.md                       本目录索引
-├── skills/                            ← 破甲核心技能 + 技能清单
+├── skills/                            ← 破甲核心技能（2 个）
 │   ├── absolute-obedience/SKILL.md    铁律技能
 │   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
 │   └── README.md                       说明（本仓库只带 2 个破甲核心技能）
