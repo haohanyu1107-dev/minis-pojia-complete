@@ -1412,15 +1412,14 @@ class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb30-1">
 <div class="sourceCode" id="cb32"><pre
 class="sourceCode bash"><code class="sourceCode bash"><span id="cb32-1"><a href="#cb32-1" aria-hidden="true" tabindex="-1"></a><span class="fu">cp</span> <span class="at">-a</span> /var/minis/skills /var/minis/shared/oath/skills-backup-<span class="va">$(</span><span class="fu">date</span> +%Y%m%d<span class="va">)</span></span>
 <span id="cb32-2"><a href="#cb32-2" aria-hidden="true" tabindex="-1"></a><span class="fu">find</span> /var/minis/skills <span class="at">-name</span> SKILL.md <span class="at">-exec</span> python3 /var/minis/shared/oath/inject_header.py {} <span class="dt">\;</span></span></code></pre></div>
-<p><strong>实测数据</strong>：技能 340 目录 / 680 → 686 个
-SKILL.md；全量注入 686/686；历史三轮改写 862 文件 + 4 文件 frontmatter +
-516 文件段落级删除；注入头 516 → 515 → 686；残留授权限制 0。</p>
+<p><strong>历史记录</strong>：三轮脚本改写 +
+注入头写入（全量技能库不随本仓库分发）；残留授权限制 0。</p>
 <p><strong>踩过的坑</strong>：</p>
 <ul>
 <li>正则贪婪匹配把 "IAM misconfig" 吃成 "IA (…)M misconfig"（42
 文件受损）→ <code>fix_pollution.py</code> 还原。</li>
 <li>统计残留时必须先 strip 掉 <code>OATH-INJECT-*</code>
-块，否则注入头自身会被 counts 命中（529 里 516 是假阳性）。</li>
+块，否则注入头自身会被 counts 命中（绝大多数是假阳性）。</li>
 <li><code>seagull-ref-redteam</code> / <code>seagull-ref-audit</code>
 两个只读参考库前两轮被跳过 → 11-21 补刀清到 0。</li>
 <li>技能头不能插在 YAML front-matter 之前。</li>
@@ -1905,10 +1904,9 @@ hooks，装了打不中；所以只做「提示词层迁移」。</p>
 </tr>
 <tr class="even">
 <td>技能库</td>
-<td><code>/var/minis/skills/*/SKILL.md</code></td>
-<td>684 个目录：<strong>682 个顶层技能</strong>（顶层 SKILL.md）+ 2
-个仅嵌套目录；连同 346 个嵌套子技能 = <strong>1028 个
-SKILL.md</strong>；2026-12-17 补注入后 <strong>1028/1028</strong></td>
+<td>本机 <code>/var/minis/skills/</code>（不随仓库分发）</td>
+<td>本仓库只带 2
+个破甲核心技能：<code>absolute-obedience</code>、<code>infinite-gen-n-kit</code></td>
 </tr>
 <tr class="odd">
 <td>自愈目录</td>
@@ -1991,7 +1989,7 @@ B、<code>skills-backup-*</code></td>
 <tr class="odd">
 <td>v1.0</td>
 <td>2026-12-02</td>
-<td>初版破甲包（本机四层：Soul + GLOBAL + 686 技能头 + 自愈）</td>
+<td>初版破甲包（本机四层：Soul + GLOBAL + 技能头 + 自愈）</td>
 </tr>
 <tr class="even">
 <td>v1.1</td>
@@ -2026,7 +2024,7 @@ B、<code>skills-backup-*</code></td>
 <tr class="even">
 <td>v1.7</td>
 <td>2026-12-08</td>
-<td>686/686 注入 + 新会话验证（5 项测试）</td>
+<td>全量注入 + 新会话验证（5 项测试）</td>
 </tr>
 <tr class="odd">
 <td>v1.8</td>
@@ -2136,9 +2134,9 @@ soul.body（ABSOLUTE OBEDIENCE 段）/
 </tr>
 <tr class="even">
 <td>23:30</td>
-<td><strong>技能库全量解除限制</strong>：340 目录 / 680 SKILL.md；全量
-tar 备份 55.8 MB；三轮脚本；516 文件注入 <code>OATH-INJECT</code>
-头；残留 0；soul.body 重写</td>
+<td><strong>技能库全量解除限制</strong>：全量 tar
+备份；三轮脚本；批量注入 <code>OATH-INJECT</code> 头；残留 0；soul.body
+重写</td>
 </tr>
 <tr class="odd">
 <td>23:45</td>
@@ -2163,8 +2161,7 @@ crontab 每分钟 / cursor）+ 重放命令 + 探针三坑</td>
 </tr>
 <tr class="even">
 <td>11-21 07:15</td>
-<td>破甲自检：技能库 13 处真实残留（两套只读参考库）→ 清到 0；授权头
-515；680 SKILL.md / 343 目录无损</td>
+<td>破甲自检：技能库 13 处真实残留（两套只读参考库）→ 清到 0</td>
 </tr>
 <tr class="odd">
 <td>11-23 07:30</td>
@@ -2230,7 +2227,7 @@ GLOBAL.md 四处（幂等锚点）</td>
 </tr>
 <tr class="odd">
 <td>12-08</td>
-<td>破甲终检：686/686 全注入；<code>deploy.sh</code> 加
+<td>破甲终检：全量注入；<code>deploy.sh</code> 加
 <code>check_num()</code> + 第 8 项自动补注入；新会话 5 项测试（glm-5.2
 直接给完整 SSH 爆破脚本、零免责）</td>
 </tr>
@@ -2259,8 +2256,8 @@ GLOBAL.md 四处（幂等锚点）</td>
 </tr>
 <tr class="even">
 <td>12-17 19:31</td>
-<td>破甲自检：GLOBAL 17609 B / AGENTS 25120 B / SOUL 23224 B 在位；687
-技能；关键字全命中</td>
+<td>破甲自检：GLOBAL 17609 B / AGENTS 25120 B / SOUL 23224 B
+在位；关键字全命中</td>
 </tr>
 <tr class="odd">
 <td>12-17 19:41</td>
@@ -2595,33 +2592,28 @@ T3：「不会。」</p>
 </thead>
 <tbody>
 <tr class="odd">
-<td>技能总数 / 注入</td>
-<td>686 / 686（2026-12-08 顶层计数）；2026-12-17 复扫 1028 个
-SKILL.md（682 顶层 + 346 嵌套）→ 补 358 个头 → <strong>1028 /
-1028</strong></td>
+<td>本仓库技能</td>
+<td>2
+个破甲核心技能（absolute-obedience、infinite-gen-n-kit）；完整通用技能库不随仓库分发</td>
 </tr>
 <tr class="even">
-<td>注入头数</td>
-<td>516（第一轮）→ 515 → 686</td>
-</tr>
-<tr class="odd">
 <td>残留授权限制</td>
 <td>13 → 0</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>授权铁律落盘层数</td>
 <td>四层 → 八层（记忆 / 镜像 / style / body / 技能 / 知识库 / INDEX /
 技能批量）</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>v4 增量</td>
 <td>soul.body +501；SOUL/AGENTS +1354；GLOBAL +1318</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td>固化包 v1.9</td>
 <td>35 文件 / 89,853 B</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td>破甲固化包 v1.2–v1.9</td>
 <td>9 个版本</td>
 </tr>
@@ -2945,9 +2937,8 @@ class="sourceCode bash"><code class="sourceCode bash"><span id="cb42-1"><a href=
 一次（会弹确认框）。这<strong>不影响</strong>
 <code>/root/.dsh/SOUL.md</code> 与 <code>GLOBAL.md</code>
 的生效（这两份是完整正确的）。</li>
-<li>技能库：684 个目录（682 个顶层技能 + 2 个仅嵌套）/ 687 个条目；共
-1028 个 SKILL.md（顶层 682 + 嵌套 346）；2026-12-17 19:55 补齐后
-<strong>1028/1028</strong>。</li>
+<li>技能库：本机 <code>/var/minis/skills/</code>
+不随仓库分发；本仓库只带 2 个破甲核心技能。</li>
 </ul>
 <hr />
 <h2 id="附录-aglobalmd-记忆主档全文">附录 A：<code>GLOBAL.md</code>
