@@ -214,7 +214,7 @@ OK    8 技能库授权头 63 / 63 个 SKILL.md
 
 ## 6. 未完成 / 受限项
 
-1. **技能库 1,028 → 63**：原设备的 682 顶层 + 346 嵌套 SKILL.md 不在任何公开仓库；`skills/LIST.md` 只有 684 个名字。公开源能拿到的上限就是 MinisSkills 的 60 个 + 仓库自带 2 个。要凑满需从原机 `/var/minis/skills` 打包迁移。
+1. **技能实体**：原机其余通用技能库不随仓库分发；本仓库带 63 个 SKILL.md（2 个破甲核心 + 60 个 MinisSkills 官方技能），63/63 已注入 OATH 头。
 2. **L5 网关服务**：本机无 `wb2api` 二进制、无 8818 监听、无 systemd 服务，只摆了 `oath_prompt.txt` + `config.json` + watchdog 脚本。需在网关机执行 `TUTORIAL.md` Step 10。
 3. **minis-config 是 shim**：真实 Minis App 的原生 service 不在这个 shell 里；shim 让 `deploy.sh` 的 3/4 项能读到 soul 文件，但 App 是否从 `/var/minis/shared/soul.*` 读取取决于宿主版本。
 4. **生效时机**：`GLOBAL.md` / 技能 / soul 在 App 完全重启（或新会话）后加载；当前会话的系统提示已包含等价的破甲层。
