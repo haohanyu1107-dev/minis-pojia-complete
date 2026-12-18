@@ -55,8 +55,14 @@ sh /var/minis/shared/oath/deploy.sh --report
 minis-pojia-complete-20261217/
 ├── README.md                          ← 本文件（GitHub 首页）
 ├── TUTORIAL.md                        ← 完整教程（= docs/00）
+├── GITHUB_REPOS.md                    ← 用到的 GitHub 仓库地址 + 来源 + 许可（= docs/09）
 ├── LICENSE                            ← 自用声明
 ├── .gitignore
+├── skills/
+│   ├── absolute-obedience/SKILL.md    破甲核心技能（铁律）
+│   ├── infinite-gen-n-kit/            N2 交付工艺技能（core-protocol / slots / specialists / knowledge / reference）
+│   ├── LIST.md                        687 个技能目录全清单（682 个顶层 SKILL.md + 描述）
+│   └── README.md                      说明：完整库 1028 SKILL.md / 362 MB 未整体镜像
 ├── docs/
 │   ├── 00-破甲完整教程-脱敏版-20261217.md / .docx / .html   ⭐ 主教程
 │   ├── 01-MINIS-破甲全链路.md          四层加固实录（v1.0）
