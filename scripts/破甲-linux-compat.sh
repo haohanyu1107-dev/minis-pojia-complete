@@ -5,7 +5,7 @@
 #   --write   真正落盘（默认 dry-run），落盘前自动 .bak 备份
 set -u
 PWSH=${PWSH:-/tmp/win_ps/pwsh/pwsh}
-LIB=${LIB:-/tmp/scan_zip/破甲脚本/deploy-lib.ps1}
+LIB=${LIB:-/var/minis/shared/破甲脚本/deploy-lib.ps1}
 TARGET=${1:-}
 [ -z "$TARGET" ] && { echo "用法: sh compat.sh <目标根目录> [--persona <路径>] [--write]"; exit 1; }
 shift
